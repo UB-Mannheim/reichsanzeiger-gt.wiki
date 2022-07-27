@@ -59,3 +59,6 @@ stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━�
 stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:50:53 val_accuracy: 0.99381  early_stopping: 0/20 0.99381
 stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 378/68252 3:41:06 0:01:13 val_accuracy: 0.99381  early_stopping: 0/20 0.99381
 ```
+
+Stage 0 took much more time. During that stage the training for `digi-gt` was still running on the same server.
+The server was also busy with other OCR tasks during some of the other stages which can explain the variations of their durations.
