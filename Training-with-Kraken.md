@@ -1,5 +1,7 @@
 ## Training Kraken
 
+Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/reichsanzeiger-gt/.
+
 The training is based on an existing model, see https://github.com/UB-Mannheim/digi-gt/wiki/Training.
 
 ```
@@ -48,4 +50,12 @@ Non-trainable params: 0
 Total params: 4.1 M                                                                                                                                                                                                   
 Total estimated model params size (MB): 16                                                                                                                                                                            
 stage 0/∞  ╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 897/68252 4:27:41 0:03:33  early_stopping: 0/20 -inf
+stage 0/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 4:27:07 val_accuracy: 0.99034  early_stopping: 0/20 0.99034
+stage 1/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:47:47 val_accuracy: 0.99192  early_stopping: 0/20 0.99192
+stage 2/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:45:30 val_accuracy: 0.99279  early_stopping: 0/20 0.99279
+stage 3/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:46:36 val_accuracy: 0.99312  early_stopping: 0/20 0.99312
+stage 4/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:47:43 val_accuracy: 0.99337  early_stopping: 0/20 0.99337
+stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:44:17 val_accuracy: 0.99345  early_stopping: 0/20 0.99345
+stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68252/68252 0:00:00 3:50:53 val_accuracy: 0.99381  early_stopping: 0/20 0.99381
+stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 378/68252 3:41:06 0:01:13 val_accuracy: 0.99381  early_stopping: 0/20 0.99381
 ```
