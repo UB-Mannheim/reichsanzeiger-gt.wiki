@@ -10,7 +10,7 @@ Overall statistics 2022-12-13
 | 2915312  | Glyphs  |
 
 Glyph statistics
-| Value  | Categorie  |
+| Value  | Category  |
 |---|---|
 | 365258 |  ASCII Spacing Symbols |
 | 225227 |  Digits |
